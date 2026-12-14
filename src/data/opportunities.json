@@ -1,0 +1,35 @@
+[
+  {
+    "id": "clinic",
+    "category": "Волонтерство",
+    "title": "День в городской клинике",
+    "place": "Городская клиника №4",
+    "duration": "1 день",
+    "date": "18 января",
+    "spots": 3,
+    "color": "#dff4ff",
+    "image": "/opportunities/clinic.svg"
+  },
+  {
+    "id": "studio",
+    "category": "Стажировка",
+    "title": "Неделя в дизайн-студии",
+    "place": "Oasis Studio",
+    "duration": "7 дней",
+    "date": "2 февраля",
+    "spots": 2,
+    "color": "#ece8ff",
+    "image": "/opportunities/studio.svg"
+  },
+  {
+    "id": "engineer",
+    "category": "Разговор",
+    "title": "Разговор с инженером",
+    "place": "Онлайн, 30 минут",
+    "duration": "30 мин",
+    "date": "Любое время",
+    "spots": 8,
+    "color": "#fff0ce",
+    "image": "/opportunities/engineer.svg"
+  }
+]
