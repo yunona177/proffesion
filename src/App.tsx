@@ -1,5 +1,5 @@
 import { createContext, useContext, useState, type ReactNode } from 'react'
-import { BrowserRouter, NavLink, Route, Routes, useNavigate, useParams } from 'react-router-dom'
+import { HashRouter, NavLink, Route, Routes, useNavigate, useParams } from 'react-router-dom'
 import professionals from './data/professionals.json'
 import opportunities from './data/opportunities.json'
 import './App.css'
@@ -365,10 +365,10 @@ function Applications() {
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <HashRouter>
       <AppProvider>
         <Layout />
       </AppProvider>
-    </BrowserRouter>
+    </HashRouter>
   )
 }
